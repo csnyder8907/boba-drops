@@ -1,0 +1,14 @@
+h1 {
+Color:blueviolet;
+text-align: center;
+
+}
+img{ 
+    width: 200px;
+    height: 150px;
+    border-style: groove;
+    border-radius: 30px;
+    border-color:blueviolet;
+    border-width: 15px;
+    
+}
